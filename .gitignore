@@ -1,0 +1,11 @@
+.DS_Store
+.obsidian/
+.vscode/
+.idea/
+*.swp
+*~
+node_modules/
+__pycache__/
+*.pyc
+.env
+.env.*
